@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="dashboard-box">
+    <h2>Minhas Tarefas</h2>
+
+    <form class="task-form" action="/add-task" method="POST">
+        <input name="title" placeholder="Nova tarefa" required>
+        <button>Adicionar</button>
+    </form>
+
+    <ul class="task-list">
+    {% for task in tasks %}
+        <li>
+            <span class="{% if task['done'] == 1 %}done{% endif %}">
+                {{ task['title'] }}
+            </span>
+            <div>
+                <a href="/toggle-task/{{ task['id'] }}">✔</a>
+                <a href="/delete-task/{{ task['id'] }}">🗑</a>
+            </div>
+        </li>
+    {% endfor %}
+    </ul>
+
+    <a class="logout" href="/logout">Sair</a>
+</div>
+
+</body>
+</html>
