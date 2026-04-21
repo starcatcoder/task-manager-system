@@ -1,25 +1,31 @@
-#  Task Manager System
+# 📋 Task Manager System: Full Stack Workflow
 
-Sistema de gerenciamento de tarefas com login e cadastro de usuários.
+Um ecossistema completo para gestão de produtividade pessoal, integrando um backend robusto em **Flask** com uma interface dinâmica. O foco deste projeto foi a implementação de um fluxo de trabalho seguro, onde cada usuário possui seu próprio ambiente isolado de tarefas.
 
-## Funcionalidades
-- Cadastro de usuário
-- Login com senha criptografada
-- Criação de tarefas
-- Marcar tarefa como concluída
-- Excluir tarefas
-- Sessão protegida
+---
 
-##  Tecnologias
-- Python
-- Flask
-- SQLite
-- HTML + CSS
+### 🛠️ Tecnologias e Infraestrutura
 
-## ▶️ Como rodar
+* **Python & Flask**: Engine principal para roteamento e lógica de servidor.
+* **SQLite & SQLAlchemy**: Persistência de dados relacional com modelagem de tabelas para Usuários e Tarefas.
+* **Werkzeug Security**: Implementação de Hash de senhas para garantir a integridade dos dados sensíveis.
+* **Jinja2**: Renderização de templates dinâmicos para uma experiência web fluida.
+* **HTML5 & CSS3**: Interface responsiva e organizada para facilitar a gestão das atividades.
 
-```bash
-git clone https://github.com/seuusuario/task-manager-system
-cd task-manager-system
-pip install -r requirements.txt
-python app.py
+---
+
+### ✨ Funcionalidades Principais
+
+* **Gestão de Identidade**: Sistema de cadastro e login com sessões protegidas por cookies de segurança.
+* **CRUD de Tarefas**: Controle total sobre o ciclo de vida das tarefas (Criação, Edição, Conclusão e Exclusão).
+* **Filtros de Status**: Organização visual entre tarefas pendentes e concluídas.
+* **Segurança de Rota**: Proteção de páginas privadas, impedindo o acesso de usuários não autenticados.
+
+---
+
+### 📦 Como Executar o Projeto
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/starcatcoder/task-manager-system.git](https://github.com/starcatcoder/task-manager-system.git)
+   cd task-manager-system
